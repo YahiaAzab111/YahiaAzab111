@@ -1,54 +1,53 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Yahia Azab — Backend, Testing and AI" width="100%" />
+<img src="assets/profile-banner.svg" alt="Eng. Yahia Azab — Software Engineer" width="100%" />
 
-# 👋 أهلًا، أنا يحيى أشرف عزب
+# Eng. Yahia Azab
 
-### Yahia Azab — Backend, Testing & AI
+### Software Engineer — Backend · Testing · AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=900&color=F6C453&center=true&vCenter=true&width=760&lines=I+build+real+systems%2C+not+just+code.;Scan+the+card.+Mark+present.+Done.;Backend+%E2%80%A2+Testing+%E2%80%A2+AI;Faculty+of+Science+%E2%80%94+Zagazig+University" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F6C453&center=true&vCenter=true&width=720&lines=I+build+real+systems%2C+not+just+code.;Backend+%7C+Testing+%7C+AI;Offline-first+desktop+and+web+applications" alt="Typing animation" />
 
 ![Zagazig University](https://img.shields.io/badge/Zagazig%20University-0B2F5E?style=for-the-badge)
-![Faculty of Science](https://img.shields.io/badge/Faculty%20of%20Science-F6C453?style=for-the-badge&logoColor=07182F)
-![Special Computer Science](https://img.shields.io/badge/Special%20Computer%20Science-16A34A?style=for-the-badge)
-![Fourth Year](https://img.shields.io/badge/Fourth%20Year-0EA5E9?style=for-the-badge)
+![Faculty of Science](https://img.shields.io/badge/Faculty%20of%20Science-111C30?style=for-the-badge)
+![Special Computer Science](https://img.shields.io/badge/Special%20Computer%20Science-0F766E?style=for-the-badge)
+![Fourth Year](https://img.shields.io/badge/Fourth%20Year-334155?style=for-the-badge)
 
 </div>
 
-## 🌟 من هنا بدأت الحكاية
+## About
 
-أنا طالب **الفرقة الرابعة، قسم حاسب خاص، كلية العلوم — جامعة الزقازيق**. بحب أبني أنظمة حقيقية تحل مشاكل حقيقية، من أول الفكرة والباك إند، لحد الاختبار والتجربة اللي يشوفها المستخدم.
+Final-year **Special Computer Science** student at the **Faculty of Science, Zagazig University**. I design and build production-style systems end to end — backend architecture, database design, desktop and web frontends, and full user-journey testing.
 
-> **مش مجرد كود… دي أنظمة بتشتغل في الحقيقة.** 🚀  
-> *I don't just write code — I build systems people can actually use.*
+> I don't just write code — I build systems people can actually use.
 
-## 🦸 مشروع التخرج — Smart Attendance System
+## Featured Project — Smart Attendance System
 
 <div align="center">
 
 [![Smart Attendance System](https://img.shields.io/badge/Smart%20Attendance%20System-Open%20the%20project-F6C453?style=for-the-badge&logo=github&logoColor=07182F)](https://github.com/YahiaAzab111/smart-attendance-system)
 
-![Offline First](https://img.shields.io/badge/Offline%20First-16A34A?style=flat-square)
+![Offline First](https://img.shields.io/badge/Offline%20First-0F766E?style=flat-square)
 ![QR Cards](https://img.shields.io/badge/QR%20Student%20Cards-0B2F5E?style=flat-square)
-![Windows](https://img.shields.io/badge/Windows%20Desktop-0EA5E9?style=flat-square&logo=windows)
-![Arabic UI](https://img.shields.io/badge/Arabic%20UI-F6C453?style=flat-square&logoColor=07182F)
+![Windows](https://img.shields.io/badge/Windows%20Desktop-334155?style=flat-square)
+![Arabic UI](https://img.shields.io/badge/Arabic%20UI-111C30?style=flat-square)
 
 </div>
 
-نظام حضور جامعي ذكي يعمل **Offline** بالكامل: تسجيل الطلاب، رفع الشيتات، توليد كارنيهات QR تلقائيًا، أخذ الحضور بالاسكان، والتقارير — من غير ورق ومن غير ما الدكتور يحتاج إنترنت وقت المحاضرة.
+A fully **offline** university attendance system — my graduation project. Student registration, sheet import, automatic QR card generation, scan-based attendance, and reporting. No paper, and no internet required during lectures.
 
-- 👥 **الفريق:** Team **Scanvengers** — سبعة أبطال، مشروع تخرج واحد، وهدف واحد: حضور من غير ورق.
-- 🎓 **تحت إشراف:** د. رحاب السواح — *Supervised by Dr. Rehab El-Sawah*
-- 🧩 **دوري:** Backend, Testing & AI
-- 🔗 **المشروع:** https://github.com/YahiaAzab111/smart-attendance-system
+- **Team:** Scanvengers (7 members)
+- **Supervisor:** Dr. Rehab El-Sawah
+- **My role:** Backend, Testing & AI
+- **Repository:** https://github.com/YahiaAzab111/smart-attendance-system
 
-## 🧬 azabiology
+## azabiology
 
-منصة تعليمية للأحياء للمرحلة الثانوية: كورسات، دروس، اختبارات، ولوحة تحكم للطالب والأدمن.
+An educational platform for secondary-school biology: courses, lessons, quizzes, and student/admin dashboards.
 
-[![azabiology.com](https://img.shields.io/badge/azabiology.com-Visit%20the%20platform-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azabiology.com)
+[![azabiology.com](https://img.shields.io/badge/azabiology.com-Visit%20the%20platform-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://azabiology.com)
 
-## 🛠️ مهاراتي — My Toolbox
+## Tech Stack
 
 <div align="center">
 
@@ -66,35 +65,34 @@
 
 </div>
 
-| المجال | اللي بعمله |
+| Area | Focus |
 |---|---|
-| ⚙️ **Backend** | APIs وأنظمة بـ PHP وLaravel وقواعد MySQL/SQLite |
-| 🖥️ **Desktop & Web** | واجهات React وتطبيقات Electron تعمل Offline |
-| 🧪 **Testing** | اختبار الرحلة كاملة كأنّي المستخدم الحقيقي |
-| 🤖 **AI** | توظيف الذكاء الاصطناعي لتسريع البناء وتحسين التجربة |
-| 🎓 **EdTech** | منصات تعليمية وأنظمة جامعية عملية |
+| **Backend** | APIs and systems with PHP / Laravel, MySQL and SQLite |
+| **Desktop & Web** | React interfaces and offline Electron applications |
+| **Testing** | End-to-end verification of the complete user journey |
+| **AI** | Applying AI tooling to accelerate building and improve UX |
+| **EdTech** | Educational platforms and practical university systems |
 
-## 💼 مشاريعي على GitHub — My Projects
+## Projects
 
 <div align="center">
 
 ![Public Repositories](https://img.shields.io/badge/Public%20Repositories-20-F6C453?style=for-the-badge&logo=github&logoColor=07182F)
-![Building](https://img.shields.io/badge/Always%20Building-16A34A?style=for-the-badge)
 
 </div>
 
-### ⭐ المشاريع المميزة
+### Featured
 
-| المشروع | الوصف | التقنية |
+| Project | Description | Stack |
 |---|---|---|
-| 🦸 [smart-attendance-system](https://github.com/YahiaAzab111/smart-attendance-system) | نظام حضور جامعي ذكي — مشروع التخرج، Offline وكارنيهات QR | PHP / Laravel / React / Electron |
-| 🎓 [HarvardX_CS50x_Project](https://github.com/YahiaAzab111/HarvardX_CS50x_Project) | مشروع HarvardX CS50x | HTML |
-| 🌐 [team-berners-website](https://github.com/YahiaAzab111/team-berners-website) | موقع فريق Berners | Web |
-| 🧑‍💻 [Protofolio](https://github.com/YahiaAzab111/Protofolio) | البورتفوليو الشخصي | HTML |
+| [smart-attendance-system](https://github.com/YahiaAzab111/smart-attendance-system) | Smart university attendance system — graduation project, offline with QR cards | PHP / Laravel / React / Electron |
+| [HarvardX_CS50x_Project](https://github.com/YahiaAzab111/HarvardX_CS50x_Project) | HarvardX CS50x project | HTML |
+| [team-berners-website](https://github.com/YahiaAzab111/team-berners-website) | Team Berners website | Web |
+| [Protofolio](https://github.com/YahiaAzab111/Protofolio) | Personal portfolio | HTML |
 
-### 🛒 E-commerce & Backend
+### E-commerce & Backend
 
-| المشروع | الوصف | التقنية |
+| Project | Description | Stack |
 |---|---|---|
 | [ecommerce](https://github.com/YahiaAzab111/ecommerce) | NTI Task — PHP Ecommerce | PHP |
 | [ecommerce_assignment](https://github.com/YahiaAzab111/ecommerce_assignment) | Ecommerce Assignment | Blade / Laravel |
@@ -105,40 +103,37 @@
 | [DecodeLabs-Backend-P2](https://github.com/YahiaAzab111/DecodeLabs-Backend-P2) | DecodeLabs Backend — Project 2 | Python |
 | [DecodeLabs-Backend-P3](https://github.com/YahiaAzab111/DecodeLabs-Backend-P3) | DecodeLabs Backend — Project 3 | Python |
 
-### 🎨 Frontend & UI — NTI Tasks
+### Frontend & UI — NTI Tasks
 
-| المشروع | الوصف | التقنية |
+| Project | Description | Stack |
 |---|---|---|
 | [Doctor-Appointment-Form](https://github.com/YahiaAzab111/Doctor-Appointment-Form) | NTI Task 1 — Image + Header + Form | HTML / CSS |
 | [Monkey-D.-Luffy](https://github.com/YahiaAzab111/Monkey-D.-Luffy) | NTI Task 2 — Header + Paragraph + Images | HTML / CSS |
 | [Bakery](https://github.com/YahiaAzab111/Bakery) | NTI Task 3 | HTML / CSS |
 | [timbo](https://github.com/YahiaAzab111/timbo) | NTI Task | CSS |
 | [moveTaxi](https://github.com/YahiaAzab111/moveTaxi) | Move Taxi | HTML |
-| [-ashraf](https://github.com/YahiaAzab111/-ashraf) | مشروع واجهة | CSS |
+| [-ashraf](https://github.com/YahiaAzab111/-ashraf) | UI project | CSS |
 
-### 📚 التعليم — CodeCamp
+### Education — CodeCamp
 
-| المشروع | الوصف | التقنية |
+| Project | Description | Stack |
 |---|---|---|
-| [lesson1](https://github.com/YahiaAzab111/lesson1) | بنك أسئلة الدرس 1-1 — CodeCamp — الباشمهندس يحيى عزب | HTML |
-| [lesson2](https://github.com/YahiaAzab111/lesson2) | بنك أسئلة الدرس التاني — CodeCamp — الباشمهندس يحيى عزب | HTML |
+| [lesson1](https://github.com/YahiaAzab111/lesson1) | Lesson 1-1 question bank — CodeCamp | HTML |
+| [lesson2](https://github.com/YahiaAzab111/lesson2) | Lesson 2 question bank — CodeCamp | HTML |
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YahiaAzab111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07182F&title_color=F6C453&icon_color=F6C453&text_color=FFFFFF" alt="Yahia Azab GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahiaAzab111&layout=compact&theme=tokyonight&hide_border=true&bg_color=07182F&title_color=F6C453&text_color=FFFFFF" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YahiaAzab111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0F1A&title_color=F6C453&icon_color=F6C453&text_color=FFFFFF" alt="Eng. Yahia Azab GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahiaAzab111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0F1A&title_color=F6C453&text_color=FFFFFF" alt="Top languages" />
 
 </div>
 
-## 🚀 اللي جاي
-
-> التخرج مش نهاية الطريق… التخرج هو بداية الانطلاق.  
-> *Graduation is not the finish line — it's the launchpad.*
+---
 
 <div align="center">
 
-**Scan the card. Mark present. Done.** ✅
+**Scan the card. Mark present. Done.**
 
 </div>
